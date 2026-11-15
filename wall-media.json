@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "revision": 1794366941843,
+    "revision": 1794771332966,
     "activeId": "b50b6865ad9726c5",
     "items": [
         {
@@ -85,6 +85,13 @@
             "name": "The Social Brief Logo",
             "type": "image",
             "url": "https://github.com/crookonoculus/livesocial-podcast-media/releases/download/wall-media/9aa6bffe491a-the-social-brief-logo.jpg",
+            "fit": "contain"
+        },
+        {
+            "id": "da457df0ca58f92e",
+            "name": "HoneyBear_Haven_Ornate_Community_Emblem",
+            "type": "image",
+            "url": "https://github.com/crookonoculus/livesocial-podcast-media/releases/download/wall-media/da457df0ca58-honeybear_haven_ornate_community_emblem.png",
             "fit": "contain"
         }
     ]
