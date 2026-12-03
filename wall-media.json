@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "revision": 1794771332966,
+    "revision": 1796271385807,
     "activeId": "b50b6865ad9726c5",
     "items": [
         {
@@ -92,6 +92,13 @@
             "name": "HoneyBear_Haven_Ornate_Community_Emblem",
             "type": "image",
             "url": "https://github.com/crookonoculus/livesocial-podcast-media/releases/download/wall-media/da457df0ca58-honeybear_haven_ornate_community_emblem.png",
+            "fit": "contain"
+        },
+        {
+            "id": "c50282b3616c615f",
+            "name": "HoneyBear Katherine’s Purple Podcast Poster 1",
+            "type": "image",
+            "url": "https://github.com/crookonoculus/livesocial-podcast-media/releases/download/wall-media/c50282b3616c-honeybear-katherine-s-purple-podcast-poster-1.png",
             "fit": "contain"
         }
     ]
